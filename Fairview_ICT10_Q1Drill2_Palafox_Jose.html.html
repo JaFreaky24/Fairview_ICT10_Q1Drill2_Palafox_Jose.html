@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Profile</title>
+    <script defer src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+</head>
+<body>
+    <h2>Student Profile Form</h2>
+
+    <label>Name:</label>
+    <input type="text" id="name"><br><br>
+
+    <label>Age:</label>
+    <input type="number" id="age"><br><br>
+
+    <label>School:</label>
+    <input type="text" id="school"><br><br>
+
+    <button id="generate-btn" py-click="generate_message()">Generate Message</button>
+
+    <h3>Generated Message:</h3>
+    <div id="output"></div>
+
+    
+    
+    <script type="py" src="main3.py"></script>
+</body>
+</html>
